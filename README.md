@@ -1,2 +1,2 @@
-# Dise-o-an-lisis-est-tico-cinem-tico-y-din-mico-de-mecanismos-rob-ticos-con-AUTODESK
+# Diseño-analisis-estático-cinemático-y-dinámico-de-mecanismos-robóticos-con-AUTODESK
 Diseñar y ensamblar un mecanismo de 4 barras con las medidas
